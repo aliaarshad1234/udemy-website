@@ -1,0 +1,123 @@
+// Slider Data
+let images = [
+    "images/banner1.jpg",
+    "images/banner2.jpg"
+];
+
+let titles = [
+    "Build fluency from $9.99",
+    "Build in-demand skills"
+];
+
+let texts = [
+    "Build cross-team skills that help you grow in any role.",
+    "Get access to 20K+ courses from real-world experts."
+];
+
+let buttons = [
+    "Explore Courses",
+    "Get Personal Plan"
+];
+
+let index = 0;
+
+function showSlide() {
+    let imgElement = document.getElementById("slider");
+    
+    imgElement.src = images[index];
+    document.getElementById("title").innerText = titles[index];
+    document.getElementById("text").innerText = texts[index];
+    document.getElementById("btn").innerText = buttons[index];
+}
+
+function nextSlide() {
+    index++;
+    if (index >= images.length) {
+        index = 0;
+    }
+    showSlide();
+}
+
+function prevSlide() {
+    index--;
+    if (index < 0) {
+        index = images.length - 1;
+    }
+    showSlide();
+}
+// =====================
+// SKILLS CLICK SLIDER
+// =====================
+
+const cards = document.querySelector(".skills-cards");
+const nextBtn = document.querySelector(".skill-next");
+const prevBtn = document.querySelector(".skill-prev");
+
+let position = 0;
+const cardWidth = 375; // 350 card + 25 gap
+
+nextBtn.addEventListener("click", () => {
+
+    if(position > -(cardWidth * 9)){
+        position -= cardWidth;
+        cards.style.transform = `translateX(${position}px)`;
+    }
+
+});
+
+prevBtn.addEventListener("click", () => {
+
+    if(position < 0){
+        position += cardWidth;
+        cards.style.transform = `translateX(${position}px)`;
+    }
+
+});
+// ===============================
+// TRENDING COURSES CLICK SLIDER
+// ===============================
+
+document.addEventListener("DOMContentLoaded", function () {
+    const courseSlider = document.querySelector(".trending .course-slider");
+    const courseNext = document.querySelector(".trending .course-next");
+    const coursePrev = document.querySelector(".trending .course-prev");
+
+    if (courseSlider && courseNext && coursePrev) {
+        let coursePosition = 0;
+
+        courseNext.addEventListener("click", function () {
+            // Live width calculate karein (1 Card Width + 20px Gap)
+            const cardWidth = courseSlider.children[0].offsetWidth + 20;
+            
+            // Total 12 cards me se 4 pehle se dikh rahe hain, baaki 8 slide honge
+            const totalCards = courseSlider.children.length;
+            const maxScroll = -(cardWidth * (totalCards - 4));
+
+            if (coursePosition > maxScroll) {
+                coursePosition -= cardWidth;
+
+                // Stop boundary check
+                if (coursePosition < maxScroll) {
+                    coursePosition = maxScroll;
+                }
+
+                courseSlider.style.transform = `translateX(${coursePosition}px)`;
+            }
+        });
+
+        coursePrev.addEventListener("click", function () {
+            const cardWidth = courseSlider.children[0].offsetWidth + 20;
+
+            if (coursePosition < 0) {
+                coursePosition += cardWidth;
+
+                // Stop boundary check
+                if (coursePosition > 0) {
+                    coursePosition = 0;
+                }
+
+                courseSlider.style.transform = `translateX(${coursePosition}px)`;
+            }
+        });
+    }
+});

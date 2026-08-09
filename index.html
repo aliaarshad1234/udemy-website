@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Udemy Clone</title>
+
+    <link rel="stylesheet" href="style.css.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR START ================= -->
+
+<header class="navbar">
+
+    <div class="logo">
+        <a href="#">Udemy</a>
+    </div>
+
+    <div class="categories">
+        <a href="#">Categories</a>
+    </div>
+
+    <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search for anything">
+    </div>
+
+    <div class="nav-links">
+        <a href="#">Plans & Pricing</a>
+        <a href="#">Udemy Business</a>
+        <a href="#">Teach on Udemy</a>
+    </div>
+
+    <div class="cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+    </div>
+
+    <div class="auth-buttons">
+        <button class="login-btn">Log in</button>
+        <button class="signup-btn">Sign up</button>
+
+        <button class="globe-btn">
+            <i class="fa-solid fa-globe"></i>
+        </button>
+    </div>
+
+</header>
+
+<!-- ================= NAVBAR END ================= -->
+
+
+
+<!-- ================= HERO START ================= -->
+
+<section class="hero">
+
+    <button class="prev" onclick="prevSlide()">
+        &#10094;
+    </button>
+
+    <img id="slider" src="images/banner1.jpg" alt="Banner">
+
+    <div class="hero-box">
+
+        <h1 id="title">
+            Build fluency from $9.99
+        </h1>
+
+        <p id="text">
+            Build cross-team skills that help you grow in any role.
+        </p>
+
+        <button id="btn">
+            Explore Courses
+        </button>
+
+    </div>
+
+    <button class="next" onclick="nextSlide()">
+        &#10095;
+    </button>
+
+</section>
+
+<!-- ================= HERO END ================= -->
+<!-- ================= SKILLS SECTION START ================= -->
+
+<section class="skills">
+
+    <div class="skills-text">
+
+        <h2>
+            Learn <em>essential</em><br>
+            career and life skills
+        </h2>
+
+        <p>
+            Udemy helps you build in-demand skills fast and advance your career in a changing job market.
+        </p>
+
+    </div>
+
+    <div class="skills-slider">
+
+        <button class="skill-prev">
+            &#10094;
+        </button>
+
+        <div class="skills-wrapper">
+
+            <div class="skills-cards">
+
+    <!-- Card 1 -->
+    <div class="card">
+        <img src="images/card1.png" alt="">
+        <div class="card-content">
+            <h3>Generative AI</h3>
+            <span>&#8594;</span>
+        </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+        <img src="images/card2.png" alt="">
+        <div class="card-content">
+            <h3>IT Certifications</h3>
+            <span>&#8594;</span>
+        </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+        <img src="images/card3.png" alt="">
+        <div class="card-content">
+            <h3>Loop Engineering</h3>
+            <span>&#8594;</span>
+        </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+        <img src="images/card4.png" alt="">
+        <div class="card-content">
+            <h3>Cloud Computing</h3>
+            <span>&#8594;</span>
+        </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="card">
+        <img src="images/card5.png" alt="">
+        <div class="card-content">
+            <h3>Cyber Security</h3>
+            <span>&#8594;</span>
+        </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="card">
+        <img src="images/card6.png" alt="">
+        <div class="card-content">
+            <h3>Python Programming</h3>
+            <span>&#8594;</span>
+        </div>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="card">
+        <img src="images/card7.png" alt="">
+        <div class="card-content">
+            <h3>JavaScript</h3>
+            <span>&#8594;</span>
+        </div>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="card">
+        <img src="images/card8.png" alt="">
+        <div class="card-content">
+            <h3>Web Development</h3>
+            <span>&#8594;</span>
+        </div>
+    
+    
+   
+    </div>
+
+   
+    </div>
+
+</div>
+        <button class="skill-next">
+            &#10095;
+        </button>
+
+  
+</section>
+
+<!-- ================= SKILLS SECTION END ================= -->
+<!-- ================= SKILLS SECTION END ================= -->
+<!-- ================= TRENDING COURSES START ================= -->
+<section class="trending">
+
+    <div class="trending-header">
+        <h2>Trending Courses</h2>
+    </div>
+
+    <div class="course-wrapper">
+
+        <button class="course-prev">&#10094;</button>
+
+        <div class="course-slider">
+
+            <!-- Course 1 -->
+            <div class="course-card">
+                <img src="images/course1.jpg" alt="">
+                <h3>100 Days of Code™: The Complete Python Pro Bootcamp</h3>
+                <p>Dr. Angela Yu</p>
+                <h4>⭐ 4.7 (250,000)</h4>
+                <h2>Rs. 2,999</h2>
+            </div>
+
+            <!-- Course 2 -->
+            <div class="course-card">
+                <img src="images/course2.jpg" alt="">
+                <h3>Python for Beginners</h3>
+                <p>AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents</p>
+                <h4>⭐ 4.8 (180,000)</h4>
+                <h2>Rs. 2,499</h2>
+            </div>
+
+            <!-- Course 3 -->
+            <div class="course-card">
+                <img src="images/course3.jpg" alt="">
+                <h3>JavaScript Masterclass</h3>
+                <p>Complete Data Analyst Bootcamp From Basics To Advanced</p>
+                <h4>⭐ 4.8 (210,000)</h4>
+                <h2>Rs. 2,999</h2>
+            </div>
+
+            <!-- Course 4 -->
+            <div class="course-card">
+                <img src="images/course4.jpg" alt="">
+                <h3>UI / UX Design</h3>
+                <p>The Complete Claude Code & Claude Cowork Masterclass [2026]</p>
+                <h4>⭐ 4.6 (95,000)</h4>
+                <h2>Rs. 1,999</h2>
+            </div>
+
+            <!-- Course 5 -->
+            <div class="course-card">
+                <img src="images/course5.jpg" alt="">
+                <h3>Cyber Security</h3>
+                <p>Microsoft Excel - Excel from Beginner to Advanced</p>
+                <h4>⭐ 4.8 (120,000)</h4>
+                <h2>Rs. 3,499</h2>
+            </div>
+
+            <!-- Course 6 -->
+            <div class="course-card">
+                <img src="images/course6.jpg" alt="">
+                <h3>Cloud Computing</h3>
+                <p>Ultimate AWS Certified Solutions Architect Associate 2026</p>
+                <h4>⭐ 4.7 (85,000)</h4>
+                <h2>Rs. 2,799</h2>
+            </div>
+
+            <!-- Course 7 -->
+            <div class="course-card">
+                <img src="images/course7.jpg" alt="">
+                <h3>Data Science</h3>
+                <p>AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents</p>
+                <h4>⭐ 4.9 (160,000)</h4>
+                <h2>Rs. 3,199</h2>
+            </div>
+
+            <!-- Course 8 -->
+            <div class="course-card">
+                <img src="images/course8.jpg" alt="">
+                <h3>Machine Learning</h3>
+                <p>Ultimate AWS Certified Solutions Architect Associate 2026</p>
+                <h4>⭐ 4.8 (145,000)</h4>
+                <h2>Rs. 3,299</h2>
+            </div>
+
+            <!-- Course 9 -->
+            <div class="course-card">
+                <img src="images/course9.jpg" alt="">
+                <h3>Ultimate AWS Certified Solutions Architect Associate 2026</h3>
+                <p>Frontend Masters</p>
+                <h4>⭐ 4.8 (110,000)</h4>
+                <h2>Rs. 2,899</h2>
+            </div>
+
+            <!-- Course 10 -->
+            <div class="course-card">
+                <img src="images/course10.jpg" alt="">
+                <h3>ChatGPT & AI Tools - From Beginner to Expert</h3>
+                <p>Google Experts</p>
+                <h4>⭐ 4.7 (90,000)</h4>
+                <h2>Rs. 2,699</h2>
+            </div>
+
+            <!-- Course 11 -->
+            <div class="course-card">
+                <img src="images/course11.jpg" alt="">
+                <h3>The AI Engineer Course 2026: Complete AI Engineer Bootcamp</h3>
+                <p>Creative Studio</p>
+                <h4>⭐ 4.6 (75,000)</h4>
+                <h2>Rs. 1,899</h2>
+            </div>
+
+            <!-- Course 12 -->
+            <div class="course-card">
+                <img src="images/course12.jpg" alt="">
+                <h3>The Complete Claude Code & Claude Cowork Masterclass [2026]</h3>
+                <p>Marketing Pro</p>
+                <h4>⭐ 4.8 (130,000)</h4>
+                <h2>Rs. 2,499</h2>
+            </div>
+
+        </div>
+
+        <button class="course-next">&#10095;</button>
+
+    </div>
+
+</section>
+<!-- ================= TRENDING COURSES END ================= -->
+<!-- ================= PERSONAL PLAN START ================= -->
+
+<section class="personal-plan">
+
+    <div class="plan-left">
+
+        <h2>
+            Reimagine your career in the AI era
+        </h2>
+
+        <p>
+            Future-proof your skills with Personal Plan. Get access to a variety of fresh content from real-world experts.
+        </p>
+
+        <div class="plan-features">
+
+            <div class="feature">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <span>Learn AI and more</span>
+            </div>
+
+            <div class="feature">
+                <i class="fa-solid fa-certificate"></i>
+                <span>Prep for a certification</span>
+            </div>
+
+            <div class="feature">
+                <i class="fa-solid fa-comments"></i>
+                <span>Practice with AI coaching</span>
+            </div>
+
+            <div class="feature">
+                <i class="fa-solid fa-lightbulb"></i>
+                <span>Advance your career</span>
+            </div>
+
+        </div>
+
+        <button class="plan-btn">
+            Learn More
+        </button>
+
+        <p class="price">
+            Starting at $11.00/month
+        </p>
+
+    </div>
+    
+
+    <div class="plan-right">
+        <img src="images/plan.webp" alt="AI Career">
+    </div>
+
+</section>
+
+   
+<!-- ================= TRUSTED COMPANIES ================= -->
+
+<section class="trusted-companies">
+
+    <p>
+        Udemy is trusted by over 17,000 companies and millions of learners around the world
+    </p>
+
+    <div class="company-logos">
+
+        <img src="images/volkswagen.svg" alt="Volkswagen">
+
+        <img src="images/samsung.svg" alt="Samsung">
+
+        <img src="images/cisco_logo.svg" alt="Cisco">
+
+        <img src="images/vimeo_logo_resized-2.svg" alt="Vimeo">
+
+        <img src="images/procter_gamble_logo.svg" alt="P&G">
+
+        <img src="images/hewlett_packard_enterprise_logo.svg" alt="HPE">
+
+        <img src="images/citi_logo.svg" alt="Citi">
+
+        <img src="images/ericsson_logo.svg" alt="Ericsson">
+
+    </div>
+
+</section>
+<!-- ================= PERSONAL PLAN END ================= -->
+<!-- ================= TESTIMONIALS ================= -->
+
+<section class="testimonials">
+
+    <h2>Join others transforming their lives through learning</h2>
+
+    <div class="testimonial-wrapper">
+
+        <!-- Card 1 -->
+        <div class="testimonial-card">
+
+            <div class="quote">“</div>
+
+            <p>
+                The course did a great job explaining AI - from development
+                through application. I appreciated the varying perspectives
+                presented, which were helpful in understanding how to use AI
+                responsibly as a tool in my profession, rather than a novelty.
+            </p>
+
+            <div class="person">
+                <img src="images/cris.jpg" alt="Cris M.">
+
+                <div>
+                    <strong>Cris M.</strong>
+                    <span>Google AI Essentials graduate</span>
+                </div>
+            </div>
+
+            <a href="#">View AI courses →</a>
+
+        </div>
+
+
+        <!-- Card 2 -->
+        <div class="testimonial-card">
+
+            <div class="quote">“</div>
+
+            <p>
+                Udemy was truly a game-changer and a great guide for me as
+                we brought Dimensional to life.
+            </p>
+
+            <div class="person">
+                <img src="images/alvin.jpg" alt="Alvin Lim">
+
+                <div>
+                    <strong>Alvin Lim</strong>
+                    <span>Technical Co-Founder, CTO at Dimensional</span>
+                </div>
+            </div>
+
+            <a href="#">View this iOS & Swift course →</a>
+
+        </div>
+
+
+        <!-- Card 3 -->
+        <div class="testimonial-card">
+
+            <div class="quote">“</div>
+
+            <p>
+                Udemy gives you the ability to be persistent. I learned
+                exactly what I needed to know in the real world. It helped
+                me sell myself to get a new role.
+            </p>
+
+            <div class="person">
+                <img src="images/william.jpg" alt="William A. Wachlin">
+
+                <div>
+                    <strong>William A. Wachlin</strong>
+                    <span>Partner Account Manager at Amazon Web Services</span>
+                </div>
+            </div>
+
+            <a href="#">View this AWS course →</a>
+
+        </div>
+
+
+        <!-- Card 4 -->
+        <div class="testimonial-card">
+
+            <div class="quote">“</div>
+
+            <p>
+                I loved the course about AI Studio. I was not aware of this
+                Google tool, but immediately after taking the course, I
+                started to use it.
+            </p>
+
+            <div class="person">
+                <img src="images/ben.jpg" alt="Ben C.">
+
+                <div>
+                    <strong>Ben C.</strong>
+                    <span>Google AI Professional Certificate graduate</span>
+                </div>
+            </div>
+
+            <a href="#">View Google AI Certificates →</a>
+
+        </div>
+
+    </div>
+
+    <a class="stories-link" href="#">
+        View all stories →
+    </a>
+
+</section>
+<!-- ================= CERTIFICATIONS ================= -->
+
+<section class="certification-section">
+
+    <div class="certification-text">
+
+        <h2>
+            Get certified and get<br>
+            ahead in your career
+        </h2>
+
+        <p>
+            Prep for certifications with comprehensive courses,
+            practice tests, and special offers on exam vouchers.
+        </p>
+
+        <a href="#">
+            Explore certifications and vouchers
+            <span>→</span>
+        </a>
+
+    </div>
+
+
+    <div class="certification-cards">
+
+        <!-- CompTIA -->
+        <div class="certification-card">
+
+            <img src="images/comptia.png" alt="CompTIA">
+
+            <h3>CompTIA</h3>
+
+            <p>
+                Cloud, Networking,<br>
+                Cybersecurity
+            </p>
+
+        </div>
+
+
+        <!-- AWS -->
+        <div class="certification-card">
+
+            <img src="images/aws.png" alt="AWS">
+
+            <h3>AWS</h3>
+
+            <p>
+                Cloud, AI, Coding, Networking
+            </p>
+
+        </div>
+
+
+        <!-- PMI -->
+        <div class="certification-card">
+
+            <img src="images/pmi.png" alt="PMI">
+
+            <h3>PMI</h3>
+
+            <p>
+                Project & Program<br>
+                Management
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= CAREER ACCELERATORS ================= -->
+
+<section class="career-section">
+
+    <h2>Ready to reimagine your career?</h2>
+
+    <p class="career-subtitle">
+        Get the skills and real-world experience employers want with Career Accelerators.
+    </p>
+
+    <div class="career-cards">
+
+        <!-- Card 1 -->
+        <div class="career-card">
+
+            <img src="images/cloud-engineer.jpg" alt="Cloud Engineer">
+
+            <h3>Cloud Engineer</h3>
+
+            <div class="career-info">
+                <span>⭐ 4.7</span>
+                <span>333K ratings</span>
+                <span>29 total hours</span>
+            </div>
+
+        </div>
+
+
+        <!-- Card 2 -->
+        <div class="career-card">
+
+            <img src="images/data-scientist.jpg" alt="Data Scientist">
+
+            <h3>Data Scientist</h3>
+
+            <div class="career-info">
+                <span>⭐ 4.5</span>
+                <span>228K ratings</span>
+                <span>47.4 total hours</span>
+            </div>
+
+        </div>
+
+
+        <!-- Card 3 -->
+        <div class="career-card">
+
+            <img src="images/digital-marketer.jpg" alt="Digital Marketer">
+
+            <h3>Digital Marketer</h3>
+
+            <div class="career-info">
+                <span>⭐ 4.6</span>
+                <span>4K ratings</span>
+                <span>28.4 total hours</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js.txt"></script>
+</body>
+</html>
